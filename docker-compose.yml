@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres-db
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  rabbit:
+    image: rabbitmq:4.0-rc-management
+    container_name: rabbit
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    env_file:
+      - .env
+    volumes:
+      - ../rabbitmq/data/:/var/lib/rabbitmq/
+      - ../rabbitmq/log/:/var/log/rabbitmq
+volumes:
+  postgres_data:

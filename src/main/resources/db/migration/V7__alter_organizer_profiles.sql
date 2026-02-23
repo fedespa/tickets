@@ -1,0 +1,8 @@
+ALTER TABLE organizer_profiles
+    ALTER COLUMN bio TYPE VARCHAR(500),
+    ALTER COLUMN logo_url TYPE VARCHAR(255),
+    ALTER COLUMN cover_image_url TYPE VARCHAR(255),
+    ALTER COLUMN instagram_url TYPE VARCHAR(255),
+    ALTER COLUMN facebook_url TYPE VARCHAR(255),
+    ALTER COLUMN twitter_url TYPE VARCHAR(255),
+    ALTER COLUMN linkedin_url TYPE VARCHAR(255);

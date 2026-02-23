@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body style="font-family: Arial, sans-serif;">
+
+<h2>Confirmá tu cuenta</h2>
+
+<p>Gracias por registrarte!</p>
+
+<a th:href="${verificationLink}"
+   href="#"
+   style="
+     display:inline-block;
+     background-color:#4CAF50;
+     color:white;
+     padding:14px 20px;
+     text-decoration:none;
+     border-radius:6px;
+     font-weight:bold;
+   ">
+    Verificar cuenta
+</a>
+
+<p>Este link expira en 24 horas.</p>
+
+</body>
+</html>

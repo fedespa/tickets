@@ -51,10 +51,6 @@ Thumbs.db
 # Env / Secrets
 # =====================
 .env
-application-local.yml
-application-local.properties
-application-dev.yml
-application-dev.properties
 *.keystore
 *.jks
 
